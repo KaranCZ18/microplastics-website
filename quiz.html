@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Microplastics Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <h2>Microplastics Quiz</h2>
+        <p id="timer">Time left: 10s</p>
+        <div id="question-container">
+            <p id="question"></p>
+            <div id="options"></div>
+        </div>
+        <button class="btn" onclick="nextQuestion()" id="next-btn" disabled>Next Question</button>
+        <p id="result"></p>
+    </div>
+    <script src="quiz.js"></script>
+</body>
+</html>
